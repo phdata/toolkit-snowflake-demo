@@ -63,3 +63,14 @@ jobs:
           name: provision-report
           path: provision/provision-report.html
           if-no-files-found: error
+
+      - name: Send failure notification
+        if: failure() && github.event_name != 'pull_request'
+        uses: ./.github/actions/slack-send
+        with:
+          slack-bot-token: ${{ secrets.slack_bot_token }}
+          channel-id: ${{ vars.slack_channel_id }}
+          name: provision
+          body: provision workflow failed in the demo account
+          environment: demo
+          status: failure
