@@ -40,3 +40,14 @@ jobs:
           name: datagen-report
           path: data-generation/datagen-report.html
           if-no-files-found: error
+
+      - name: Send failure notification
+        if: failure()
+        uses: ./.github/actions/slack-send
+        with:
+          slack-bot-token: ${{ secrets.slack_bot_token }}
+          channel-id: ${{ vars.slack_channel_id }}
+          name: data-generation
+          body: data-generation workflow failed in the demo account
+          environment: demo
+          status: failure

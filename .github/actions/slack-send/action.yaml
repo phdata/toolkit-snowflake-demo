@@ -1,0 +1,87 @@
+name: Slack Send
+description: Send a Slack notification (modeled on the toolkit repository's slack-send action)
+inputs:
+  slack-bot-token:
+    description: The Slack bot token
+    required: true
+  channel-id:
+    description: The Slack channel ID to send to
+    required: true
+  environment:
+    description: The environment being used
+    required: true
+  name:
+    description: The component name
+    required: true
+  body:
+    description: The message body
+    required: true
+  status:
+    description: The status (in-progress, success, failure, cancelled)
+    required: false
+outputs:
+  ts:
+    description: The timestamp of the message posted to Slack
+    value: ${{ steps.slack.outputs.ts }}
+runs:
+  using: composite
+  steps:
+  - name: Set message
+    id: set-message
+    shell: bash
+    run: |
+      # truncate SHA to first 7 characters
+      echo "sha=$(echo ${{ github.sha }} | head -c 7)" >> $GITHUB_OUTPUT
+
+      commit_url=${{ format('{0}/{1}/commit/{2}', github.server_url, github.repository, github.sha) }}
+      echo "commit_url=$commit_url" >> $GITHUB_OUTPUT
+
+      if [[ "${{ inputs.status }}" == "in-progress" ]]; then
+        echo "status_message=:clock1: In Progress" >> $GITHUB_OUTPUT
+      elif [[ "${{ inputs.status }}" == "success" ]]; then
+        echo "status_message=:white_check_mark: Success" >> $GITHUB_OUTPUT
+      elif [[ "${{ inputs.status }}" == "failure" ]]; then
+        echo "status_message=:x: Failure" >> $GITHUB_OUTPUT
+      elif [[ "${{ inputs.status }}" == "cancelled" ]]; then
+        echo "status_message=:heavy_multiplication_x: Cancelled" >> $GITHUB_OUTPUT
+      else
+        echo "status_message=Info" >> $GITHUB_OUTPUT
+      fi
+  - name: Send Slack notification
+    id: slack
+    uses: slackapi/slack-github-action@v4
+    with:
+      method: chat.postMessage
+      token: ${{ inputs.slack-bot-token }}
+      payload: |
+        {
+          "channel": "${{ inputs.channel-id }}",
+          "text": "${{ inputs.body }}",
+          "blocks": [
+            {
+              "type": "section",
+              "text": {
+                "type": "plain_text",
+                "text": "${{ inputs.body }}"
+              },
+              "fields": [
+                {
+                  "type": "mrkdwn",
+                  "text": "*Status*:\n${{ steps.set-message.outputs.status_message }}"
+                },
+                {
+                  "type": "mrkdwn",
+                  "text": "*Commit*:\n<${{ steps.set-message.outputs.commit_url }}|${{ steps.set-message.outputs.sha }}>"
+                },
+                {
+                  "type": "mrkdwn",
+                  "text": "*Environment*:\n${{ inputs.environment }}"
+                },
+                {
+                  "type": "mrkdwn",
+                  "text": "*Component*:\n<${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}|${{ inputs.name }}>"
+                }
+              ]
+            }
+          ]
+        }
