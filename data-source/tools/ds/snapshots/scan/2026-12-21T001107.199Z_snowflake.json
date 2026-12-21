@@ -1,59 +1,21 @@
 {
-  "erdGraph": {
-    "edges": [
-      {
-        "from": "SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY"
-      },
-      {
-        "from": "SYNTHETIC_SALES.MAIN.PRODUCT",
-        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY"
-      }
-    ],
-    "vertices": [
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "CUSTOMER"
-      },
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "ORDER_HISTORY"
-      },
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.PRODUCT",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "PRODUCT"
-      }
-    ]
-  },
   "metadata": {
     "identifier": {
-      "id": "snowflake:scan:2026-10-21T001707.250Z",
+      "id": "snowflake:scan:2026-12-21T001107.199Z",
       "tool": "ds",
       "source": "snowflake",
       "type": "scan",
-      "timestamp": "2026-10-21T00:17:07.250Z"
+      "timestamp": "2026-12-21T00:11:07.199Z"
     },
     "source": {
       "name": "snowflake",
       "type": "snowflake",
       "accountName": "PHDATAPARTNER-DEMO"
     },
-    "version": "0.106.0",
+    "version": "0.122.0",
     "license": "PRO",
-    "start": "2026-10-21T00:16:48.614170Z",
-    "end": "2026-10-21T00:17:07.250848Z"
+    "start": "2026-12-21T00:10:47.505993622Z",
+    "end": "2026-12-21T00:11:07.199774068Z"
   },
   "tables": [
     {
@@ -185,6 +147,7 @@
           ]
         }
       ],
+      "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
       "identityColumn": {
         "name": "ID",
         "ordinalPosition": 1,
@@ -206,8 +169,7 @@
         "identity": false,
         "primaryKey": true,
         "partitionKey": false
-      },
-      "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER"
+      }
     },
     {
       "database": "SYNTHETIC_SALES",
@@ -339,6 +301,7 @@
           "referenceDatabase": "SYNTHETIC_SALES",
           "referenceSchema": "MAIN",
           "referenceTable": "CUSTOMER",
+          "referenceQualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
           "referenceColumns": [
             "ID"
           ]
@@ -352,6 +315,7 @@
           "referenceDatabase": "SYNTHETIC_SALES",
           "referenceSchema": "MAIN",
           "referenceTable": "PRODUCT",
+          "referenceQualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
           "referenceColumns": [
             "ID"
           ]
@@ -554,6 +518,7 @@
           ]
         }
       ],
+      "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
       "identityColumn": {
         "name": "ID",
         "ordinalPosition": 1,
@@ -575,8 +540,7 @@
         "identity": false,
         "primaryKey": true,
         "partitionKey": false
-      },
-      "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT"
+      }
     }
   ],
   "views": [
@@ -998,7 +962,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_ATTRIBUTES",
       "type": "VIEW",
-      "comment": "Employment, job openings, labor turnover, and wages tracked across US regions in the LAUS, JOLTS, and SAE reports from the BLS.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_employment_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, related industry, and size of the establishment referenced.",
+      "comment": "Employment, unemployment, job openings, labor turnover, hours, and earnings tracked for the US and its regions in the BLS Employment Situation (CES and CPS), LAUS, JOLTS, and SAE reports.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: the monthly Employment Situation release combines the Current Employment Statistics (CES) payroll survey, which provides national employment, hours, and earnings by industry, and the Current Population Survey (CPS) household survey, which provides national labor force, employment, and unemployment statistics by demographic group; Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_employment_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, related industry, and size of the establishment referenced.",
       "columns": [
         {
           "name": "VARIABLE",
@@ -1075,18 +1039,18 @@
           "comment": "Frequency of the variable measurement",
           "type": {
             "name": "TEXT",
-            "precision": 7,
+            "precision": 16777216,
             "scale": 0,
-            "length": 7
+            "length": 16777216
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 7,
+            "precision": 16777216,
             "scale": 0,
-            "length": 7
+            "length": 16777216
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(7)",
+          "dataType": "TEXT(16777216)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -1118,21 +1082,21 @@
         {
           "name": "REPORT",
           "ordinalPosition": 6,
-          "comment": "BLS dataset the time series originates from",
+          "comment": "BLS dataset the time series originates from: Current Employment Statistics (National), Current Population Survey (CPS), JOLTS, Local Area Unemployment, or State and Metro Employment",
           "type": {
             "name": "TEXT",
-            "precision": 26,
+            "precision": 40,
             "scale": 0,
-            "length": 26
+            "length": 40
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 26,
+            "precision": 40,
             "scale": 0,
-            "length": 26
+            "length": 40
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(26)",
+          "dataType": "TEXT(40)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -1208,7 +1172,7 @@
           "partitionKey": false
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.290Z",
+      "createdAt": "2026-11-04T21:43:24.983Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_ATTRIBUTES"
     },
     {
@@ -1216,7 +1180,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_TIMESERIES",
       "type": "VIEW",
-      "comment": "Employment, job openings, labor turnover, and wages tracked across US regions in the LAUS, JOLTS, and SAE reports from the BLS.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nEach row represents a distinct timeseries collected by the BLS reports (LAUS, JOLTS, and SAE), date, and value by geographic entity JOINABLE to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_employment_attributes table.",
+      "comment": "Employment, unemployment, job openings, labor turnover, hours, and earnings tracked for the US and its regions in the BLS Employment Situation (CES and CPS), LAUS, JOLTS, and SAE reports.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: the monthly Employment Situation release combines the Current Employment Statistics (CES) payroll survey, which provides national employment, hours, and earnings by industry, and the Current Population Survey (CPS) household survey, which provides national labor force, employment, and unemployment statistics by demographic group; Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nEach row represents a distinct timeseries collected by the BLS reports (CES, CPS, LAUS, JOLTS, and SAE), date, and value by geographic entity JOINABLE to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_employment_attributes table.",
       "columns": [
         {
           "name": "GEO_ID",
@@ -1332,9 +1296,32 @@
           "identity": false,
           "primaryKey": false,
           "partitionKey": false
+        },
+        {
+          "name": "VALUE_STATUS",
+          "ordinalPosition": 6,
+          "comment": "Revision status of the value: PRELIMINARY (BLS may still revise it: the latest months of CES, SAE, LAUS, JOLTS and PPI, the latest 4 months of Import/Export prices, initial Chained CPI), INTERIM (Chained CPI interim), FINAL, or REVISED (a final value BLS later changed, e.g. an annual benchmark or a seasonal factor recalculation, or one BLS marks revised or corrected). Revisions are tracked from this column's first publication; earlier ones are FINAL.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.285Z",
+      "createdAt": "2026-11-20T18:16:14.212Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_TIMESERIES"
     },
     {
@@ -1342,7 +1329,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_PRICE_ATTRIBUTES",
       "type": "VIEW",
-      "comment": "US CPI and average price data, measuring average change in prices paid by consumers for goods and services over time and thus inflation, reported by the Bureau of Labor Statistics.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service).\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_price_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, consumer product, and CPI base type (e.g., standard or alternative).",
+      "comment": "US consumer, producer and import/export price indexes and average prices from the Bureau of Labor Statistics, with CPI (CPI-U, CPI-W, chained C-CPI-U), average prices, Producer Price Indexes and Import/Export Price Indexes.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. Next to the CPI for All Urban Consumers (CPI-U), it covers the CPI for Urban Wage Earners and Clerical Workers (CPI-W, the basis of Social Security cost-of-living adjustments) and the Chained CPI for All Urban Consumers (C-CPI-U), which accounts for consumers substituting between items. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service). The Producer Price Index (PPI) measures the average change in selling prices received by domestic producers, by commodity (including the headline Final Demand index) and by NAICS industry. The Import/Export Price Indexes measure the change in prices of goods and services traded with other countries, by BEA end use, NAICS, Harmonized System and country or region of origin or destination.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_price_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, frequency, unit (index base), product, and CPI base type (e.g., standard or alternative).\n\nThe PPI, Import/Export, CPI-W and C-CPI-U variables are BLS series ids with a frequency and seasonal adjustment suffix (e.g. WPSFD4.M_SA, EIUIR.M_NSA, CWURSA0SA01982-84.M, as in the financial_economic_indicators tables), named after the BLS title with its code, frequency and index base (e.g. \"PPI Commodity: Final demand (code FD4), Monthly, 2009-11 Index Date (Seasonally adjusted)\"). PPI values are preliminary for four months after first publication, Import/Export values may be revised in each of the three following months, and C-CPI-U values are initial, then interim, and final 10-12 months later; each series is revised in place, and earlier values are kept in the history and point-in-time tables.\n\nImport/Export Price Indexes by origin or destination name their trade partner in exporter_geo_id and importer_geo_id (e.g. imports from China: exporter country/CHN, importer country/USA; BLS regions such as the Pacific Rim are country groups in the geography tables).",
       "columns": [
         {
           "name": "VARIABLE",
@@ -1462,21 +1449,21 @@
         {
           "name": "REPORT",
           "ordinalPosition": 6,
-          "comment": "BLS dataset the time series originates from",
+          "comment": "BLS dataset the time series originates from (Consumer Price Index, Average Price, Consumer Price Index (CPI-W), Chained Consumer Price Index (C-CPI-U), Producer Price Index by Commodity, Producer Price Index by Industry, Import and Export Price Indexes)",
           "type": {
             "name": "TEXT",
-            "precision": 20,
+            "precision": 38,
             "scale": 0,
-            "length": 20
+            "length": 38
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 20,
+            "precision": 38,
             "scale": 0,
-            "length": 20
+            "length": 38
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(20)",
+          "dataType": "TEXT(38)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -1485,7 +1472,7 @@
         {
           "name": "PRODUCT",
           "ordinalPosition": 7,
-          "comment": "Consumer product being measured",
+          "comment": "Product, commodity, industry or trade category being measured, as BLS describes it",
           "type": {
             "name": "TEXT",
             "precision": 16777216,
@@ -1508,28 +1495,120 @@
         {
           "name": "BASE_TYPE",
           "ordinalPosition": 8,
-          "comment": "Base type utilized for CPI measurement, standard or alternative",
+          "comment": "Base type utilized for CPI measurement, standard or alternative (CPI series only)",
           "type": {
             "name": "TEXT",
-            "precision": 24,
+            "precision": 16777216,
             "scale": 0,
-            "length": 24
+            "length": 16777216
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 24,
+            "precision": 16777216,
             "scale": 0,
-            "length": 24
+            "length": 16777216
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(24)",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
+        },
+        {
+          "name": "EXPORTER_GEO_ID",
+          "ordinalPosition": 9,
+          "comment": "A unique identifier for the exporting country or region of an Import/Export Price Index by origin or destination (country/USA for US exports), NULL otherwise. Joinable to other geography tables including GEOGRAPHY_INDEX, GEOGRAPHY_RELATIONSHIPS, and GEOGRAPHY_CHARACTERISTICS.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
+        },
+        {
+          "name": "IMPORTER_GEO_ID",
+          "ordinalPosition": 10,
+          "comment": "A unique identifier for the importing country or region of an Import/Export Price Index by origin or destination (country/USA for US imports), NULL otherwise. Joinable to other geography tables including GEOGRAPHY_INDEX, GEOGRAPHY_RELATIONSHIPS, and GEOGRAPHY_CHARACTERISTICS.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
+        },
+        {
+          "name": "CLASSIFICATION",
+          "ordinalPosition": 11,
+          "comment": "Classification of the series, as BLS names it: the survey for CPI-U, CPI-W, C-CPI-U, Average Price, PPI Commodity and PPI Industry; for Import/Export Price Indexes the classification of the index (BEA End Use, NAICS, Harmonized System, Advanced Technology Products, Services, Balance of Payments, International Services, or Terms of Trade)",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
+        },
+        {
+          "name": "ITEM_CODE",
+          "ordinalPosition": 12,
+          "comment": "BLS item code of the series: the item_code of the BLS series files for CPI-U, CPI-W, C-CPI-U (e.g. SA0) and Average Price (e.g. 701111); for PPI and Import/Export the code shown in variable_name (PPI Commodity group and item, e.g. FD4; PPI Industry industry or industry/product, e.g. 325314; Import/Export e.g. 0102, ATP01, C131). NULL when the series has no code (e.g. all commodities)",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
           "partitionKey": false
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.068Z",
+      "createdAt": "2026-11-20T18:14:54.048Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_PRICE_ATTRIBUTES"
     },
     {
@@ -1537,7 +1616,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_PRICE_TIMESERIES",
       "type": "VIEW",
-      "comment": "US CPI and average price data, measuring average change in prices paid by consumers for goods and services over time and thus inflation, at the country, region, division, and CBSA levels, reported by the Bureau of Labor Statistics.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service).\n\nEach row represents a distinct timeseries from the CPI & Average Price BLS reports, date, and value by geographic entity, joinable to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_price_attributes table.",
+      "comment": "US consumer, producer and import/export price indexes and average prices from the Bureau of Labor Statistics, with CPI (CPI-U, CPI-W, chained C-CPI-U) and average prices at the country, region, division, and CBSA levels, and the national Producer Price Indexes and Import/Export Price Indexes.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. Next to the CPI for All Urban Consumers (CPI-U), it covers the CPI for Urban Wage Earners and Clerical Workers (CPI-W, the basis of Social Security cost-of-living adjustments) and the Chained CPI for All Urban Consumers (C-CPI-U), which accounts for consumers substituting between items. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service). The Producer Price Index (PPI) measures the average change in selling prices received by domestic producers, by commodity (including the headline Final Demand index) and by NAICS industry. The Import/Export Price Indexes measure the change in prices of goods and services traded with other countries, by BEA end use, NAICS, Harmonized System and country or region of origin or destination.\n\nEach row represents a distinct timeseries from the CPI, Average Price, PPI and Import/Export BLS reports, date, and value by geographic entity, joinable to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_price_attributes table.\n\nThe PPI, Import/Export, CPI-W and C-CPI-U variables are BLS series ids with a frequency and seasonal adjustment suffix (e.g. WPSFD4.M_SA, EIUIR.M_NSA, CWURSA0SA01982-84.M, as in the financial_economic_indicators tables), named after the BLS title with its code, frequency and index base (e.g. \"PPI Commodity: Final demand (code FD4), Monthly, 2009-11 Index Date (Seasonally adjusted)\"). PPI values are preliminary for four months after first publication, Import/Export values may be revised in each of the three following months, and C-CPI-U values are initial, then interim, and final 10-12 months later; each series is revised in place, and earlier values are kept in the history and point-in-time tables.",
       "columns": [
         {
           "name": "GEO_ID",
@@ -1653,9 +1732,32 @@
           "identity": false,
           "primaryKey": false,
           "partitionKey": false
+        },
+        {
+          "name": "VALUE_STATUS",
+          "ordinalPosition": 6,
+          "comment": "Revision status of the value: PRELIMINARY (BLS may still revise it: the latest months of CES, SAE, LAUS, JOLTS and PPI, the latest 4 months of Import/Export prices, initial Chained CPI), INTERIM (Chained CPI interim), FINAL, or REVISED (a final value BLS later changed, e.g. an annual benchmark or a seasonal factor recalculation, or one BLS marks revised or corrected). Revisions are tracked from this column's first publication; earlier ones are FINAL.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.149Z",
+      "createdAt": "2026-11-20T18:14:54.047Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_PRICE_TIMESERIES"
     },
     {
@@ -11251,5 +11353,57 @@
       "createdAt": "2025-11-22T19:36:04.195Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.US_ECONOMIC_CENSUS_TIMESERIES"
     }
-  ]
+  ],
+  "erdGraph": {
+    "edges": [
+      {
+        "from": "SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY"
+      },
+      {
+        "from": "SYNTHETIC_SALES.MAIN.PRODUCT",
+        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY"
+      }
+    ],
+    "vertices": [
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "CUSTOMER"
+      },
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "ORDER_HISTORY"
+      },
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.PRODUCT",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "PRODUCT"
+      }
+    ]
+  },
+  "identifierContext": {
+    "quoter": {
+      "type": "identifier",
+      "datasourceType": "snowflake",
+      "start": "\"",
+      "end": "\""
+    },
+    "source": "SYSTEM",
+    "unquotedIdentifierStorage": "UPPER_CASE",
+    "quotedIdentifierStorage": "MIXED_CASE",
+    "unquotedCaseSensitive": false,
+    "quotedCaseSensitive": true,
+    "namespaceSeparator": "."
+  }
 }
