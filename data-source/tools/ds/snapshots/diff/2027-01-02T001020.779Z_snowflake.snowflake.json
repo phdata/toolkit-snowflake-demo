@@ -1,76 +1,36 @@
 {
-  "erdGraph": {
-    "edges": [
-      {
-        "from": "SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "diffType": "UNCHANGED"
-      },
-      {
-        "from": "SYNTHETIC_SALES.MAIN.PRODUCT",
-        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "diffType": "UNCHANGED"
-      }
-    ],
-    "vertices": [
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "CUSTOMER"
-      },
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "ORDER_HISTORY"
-      },
-      {
-        "id": "TABLE-SYNTHETIC_SALES.MAIN.PRODUCT",
-        "type": "TABLE",
-        "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
-        "database": "SYNTHETIC_SALES",
-        "schema": "MAIN",
-        "name": "PRODUCT"
-      }
-    ]
-  },
   "metadata": {
     "identifier": {
-      "id": "snowflake.snowflake:diff:2026-11-02T001306.939Z",
+      "id": "snowflake.snowflake:diff:2027-01-02T001020.779Z",
       "tool": "ds",
       "source": "snowflake.snowflake",
       "type": "diff",
-      "timestamp": "2026-11-02T00:13:06.939Z"
+      "timestamp": "2027-01-02T00:10:20.779Z"
     },
     "source": {
       "name": "snowflake",
       "type": "snowflake",
       "lineage": {
         "scan": {
-          "id": "snowflake:scan:2026-11-01T001436.094Z",
+          "id": "snowflake:scan:2027-01-01T001133.274Z",
           "tool": "ds",
           "source": "snowflake",
           "type": "scan",
-          "timestamp": "2026-11-01T00:14:36.094Z"
+          "timestamp": "2027-01-01T00:11:33.274Z"
         },
         "profile": {
-          "id": "snowflake:profile:2026-11-01T001457.173Z",
+          "id": "snowflake:profile:2027-01-01T001149.845Z",
           "tool": "ds",
           "source": "snowflake",
           "type": "profile",
-          "timestamp": "2026-11-01T00:14:57.173Z"
+          "timestamp": "2027-01-01T00:11:49.845Z"
         },
         "match": {
-          "id": "snowflake.snowflake:match:2026-11-02T001306.533Z",
+          "id": "snowflake.snowflake:match:2027-01-02T001020.130Z",
           "tool": "ds",
           "source": "snowflake.snowflake",
           "type": "match",
-          "timestamp": "2026-11-02T00:13:06.533Z"
+          "timestamp": "2027-01-02T00:10:20.130Z"
         }
       },
       "accountName": "PHDATAPARTNER-DEMO"
@@ -80,33 +40,33 @@
       "type": "snowflake",
       "lineage": {
         "scan": {
-          "id": "snowflake:scan:2026-11-02T001237.781Z",
+          "id": "snowflake:scan:2027-01-02T000943.354Z",
           "tool": "ds",
           "source": "snowflake",
           "type": "scan",
-          "timestamp": "2026-11-02T00:12:37.781Z"
+          "timestamp": "2027-01-02T00:09:43.354Z"
         },
         "profile": {
-          "id": "snowflake:profile:2026-11-02T001255.351Z",
+          "id": "snowflake:profile:2027-01-02T001003.681Z",
           "tool": "ds",
           "source": "snowflake",
           "type": "profile",
-          "timestamp": "2026-11-02T00:12:55.351Z"
+          "timestamp": "2027-01-02T00:10:03.681Z"
         },
         "match": {
-          "id": "snowflake.snowflake:match:2026-11-02T001306.533Z",
+          "id": "snowflake.snowflake:match:2027-01-02T001020.130Z",
           "tool": "ds",
           "source": "snowflake.snowflake",
           "type": "match",
-          "timestamp": "2026-11-02T00:13:06.533Z"
+          "timestamp": "2027-01-02T00:10:20.130Z"
         }
       },
       "accountName": "PHDATAPARTNER-DEMO"
     },
-    "version": "0.106.0",
+    "version": "0.122.0",
     "license": "PRO",
-    "start": "2026-11-02T00:13:06.798845Z",
-    "end": "2026-11-02T00:13:06.939718Z"
+    "start": "2027-01-02T00:10:20.577742109Z",
+    "end": "2027-01-02T00:10:20.779538198Z"
   },
   "tables": [
     {
@@ -181,17 +141,17 @@
               },
               {
                 "name": "stddev",
-                "value": 7864.222858945632,
+                "value": 7758.663282459744,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 7864.222858945632 and target value 7859.9189872421075 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 7859.9189872421075,
-                      "type": "MODIFIED"
+                      "target": 7754.527299135583,
+                      "description": "Source value 7758.663282459744 and target value 7754.527299135583 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -313,17 +273,17 @@
               },
               {
                 "name": "null_count",
-                "value": 161884,
+                "value": 166909,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 161884 and target numeric 162085 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 162085,
-                      "type": "MODIFIED"
+                      "target": 167110,
+                      "description": "Source numeric 166909 and target numeric 167110 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               }
             ],
@@ -721,32 +681,32 @@
         "gauges": [
           {
             "name": "hash_agg",
-            "value": -2201252512097874539,
+            "value": -1552054572985958408,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric -2201252512097874539 and target numeric -3118818201231354378 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": -3118818201231354378,
-                  "type": "MODIFIED"
+                  "target": 1202424407986664940,
+                  "description": "Source numeric -1552054572985958408 and target numeric 1202424407986664940 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           },
           {
             "name": "row_count",
-            "value": 607452,
+            "value": 626127,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric 607452 and target numeric 608199 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": 608199,
-                  "type": "MODIFIED"
+                  "target": 626874,
+                  "description": "Source numeric 626127 and target numeric 626874 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           }
         ],
@@ -769,6 +729,7 @@
           }
         }
       ],
+      "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
       "identityColumn": {
         "name": "ID",
         "ordinalPosition": 1,
@@ -814,7 +775,7 @@
             },
             {
               "name": "stddev",
-              "value": 7864.222858945632
+              "value": 7758.663282459744
             },
             {
               "name": "zero_count",
@@ -850,7 +811,6 @@
           ]
         }
       },
-      "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
       "diff": {
         "type": "MODIFIED"
       }
@@ -927,17 +887,17 @@
               },
               {
                 "name": "stddev",
-                "value": 4784.5493835891175,
+                "value": 4714.230733686568,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 4784.5493835891175 and target value 4781.665985020389 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 4781.665985020389,
-                      "type": "MODIFIED"
+                      "target": 4711.4924218697415,
+                      "description": "Source value 4714.230733686568 and target value 4711.4924218697415 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -1052,17 +1012,17 @@
               },
               {
                 "name": "stddev",
-                "value": 926.7824078558031,
+                "value": 911.5235383658504,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 926.7824078558031 and target value 926.1572781844345 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 926.1572781844345,
-                      "type": "MODIFIED"
+                      "target": 910.9287538128325,
+                      "description": "Source value 911.5235383658504 and target value 910.9287538128325 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -1177,17 +1137,17 @@
               },
               {
                 "name": "stddev",
-                "value": 3673.079279702795,
+                "value": 3612.7899309984796,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 3673.079279702795 and target value 3670.609255558265 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 3670.609255558265,
-                      "type": "MODIFIED"
+                      "target": 3610.4399529644584,
+                      "description": "Source value 3612.7899309984796 and target value 3610.4399529644584 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -1267,36 +1227,29 @@
             "gauges": [
               {
                 "name": "distinct_count",
-                "value": 3398402,
+                "value": 3506671,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 3398402 and target numeric 3402884 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 3402884,
-                      "type": "MODIFIED"
+                      "target": 3511015,
+                      "description": "Source numeric 3506671 and target numeric 3511015 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
                 "name": "max",
-                "value": "2026-10-31T10:45:11.889+00:00",
+                "value": "2026-12-31T03:51:17.612Z",
                 "diff": {
-                  "events": [
-                    {
-                      "path": "value",
-                      "target": "2026-11-01T10:45:11.889+00:00",
-                      "type": "MODIFIED"
-                    }
-                  ],
-                  "type": "MODIFIED"
+                  "type": "UNCHANGED"
                 }
               },
               {
                 "name": "min",
-                "value": "1990-10-01T18:20:53.619+00:00",
+                "value": "1990-10-01T18:20:53.619Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
@@ -1313,57 +1266,57 @@
               {
                 "name": "top_values",
                 "value": [
-                  "1999-12-12T18:31:38.171+00:00",
-                  "1998-12-08T23:51:17.790+00:00",
-                  "1998-12-04T21:49:59.944+00:00",
-                  "2023-12-05T11:19:38.362+00:00",
-                  "2012-12-05T11:19:38.362+00:00",
-                  "2000-12-07T23:39:10.137+00:00",
-                  "2020-12-05T11:19:38.362+00:00",
-                  "2001-12-11T06:10:14.324+00:00",
-                  "2000-12-09T20:52:59.036+00:00",
-                  "2000-12-24T00:51:49.371+00:00",
-                  "2004-12-06T02:30:27.087+00:00",
-                  "2000-12-10T02:30:27.087+00:00",
-                  "2001-12-06T13:51:06.845+00:00",
-                  "2001-12-11T06:36:44.100+00:00",
-                  "1993-12-11T00:32:22.614+00:00",
-                  "1994-12-11T17:43:45.069+00:00",
-                  "1995-12-14T00:16:39.383+00:00",
-                  "2015-12-03T21:28:41.229+00:00",
-                  "2016-12-03T21:28:41.229+00:00",
-                  "2017-12-03T21:28:41.229+00:00"
+                  "1999-12-12T18:31:38.171Z",
+                  "1998-12-08T23:51:17.790Z",
+                  "2012-12-05T11:19:38.362Z",
+                  "1998-12-04T21:49:59.944Z",
+                  "2023-12-05T11:19:38.362Z",
+                  "2001-12-11T06:10:14.324Z",
+                  "2000-12-07T23:39:10.137Z",
+                  "2016-12-03T21:28:41.229Z",
+                  "2020-12-05T11:19:38.362Z",
+                  "1993-12-11T00:32:22.614Z",
+                  "1995-12-14T00:16:39.383Z",
+                  "2000-12-24T00:51:49.371Z",
+                  "2001-12-11T06:36:44.100Z",
+                  "2015-12-03T21:28:41.229Z",
+                  "1994-12-11T17:43:45.069Z",
+                  "2000-12-09T20:52:59.036Z",
+                  "2004-12-06T02:30:27.087Z",
+                  "2000-12-10T02:30:27.087Z",
+                  "2001-12-06T13:51:06.845Z",
+                  "2000-12-12T20:53:52.842Z"
                 ],
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
+                      "type": "MODIFIED",
                       "path": "value",
                       "target": [
-                        "1999-12-12T18:31:38.171+00:00",
-                        "1998-12-08T23:51:17.790+00:00",
-                        "1998-12-04T21:49:59.944+00:00",
-                        "2012-12-05T11:19:38.362+00:00",
-                        "2023-12-05T11:19:38.362+00:00",
-                        "2000-12-07T23:39:10.137+00:00",
-                        "2020-12-05T11:19:38.362+00:00",
-                        "2001-12-11T06:10:14.324+00:00",
-                        "2000-12-09T20:52:59.036+00:00",
-                        "2000-12-24T00:51:49.371+00:00",
-                        "2004-12-06T02:30:27.087+00:00",
-                        "2000-12-10T02:30:27.087+00:00",
-                        "2001-12-06T13:51:06.845+00:00",
-                        "2001-12-11T06:36:44.100+00:00",
-                        "2015-12-03T21:28:41.229+00:00",
-                        "1993-12-11T00:32:22.614+00:00",
-                        "1994-12-11T17:43:45.069+00:00",
-                        "1995-12-14T00:16:39.383+00:00",
-                        "2016-12-03T21:28:41.229+00:00",
-                        "2017-12-03T21:28:41.229+00:00"
-                      ],
-                      "type": "MODIFIED"
+                        "1999-12-12T18:31:38.171Z",
+                        "1998-12-08T23:51:17.790Z",
+                        "2012-12-05T11:19:38.362Z",
+                        "1998-12-04T21:49:59.944Z",
+                        "2023-12-05T11:19:38.362Z",
+                        "2001-12-11T06:10:14.324Z",
+                        "2000-12-07T23:39:10.137Z",
+                        "2016-12-03T21:28:41.229Z",
+                        "2020-12-05T11:19:38.362Z",
+                        "1993-12-11T00:32:22.614Z",
+                        "1994-12-11T17:43:45.069Z",
+                        "1995-12-14T00:16:39.383Z",
+                        "2000-12-24T00:51:49.371Z",
+                        "2001-12-11T06:36:44.100Z",
+                        "2015-12-03T21:28:41.229Z",
+                        "2000-12-09T20:52:59.036Z",
+                        "2004-12-06T02:30:27.087Z",
+                        "2000-12-10T02:30:27.087Z",
+                        "2001-12-06T13:51:06.845Z",
+                        "2000-12-12T20:53:52.842Z"
+                      ]
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               }
             ],
@@ -1406,46 +1359,53 @@
             "gauges": [
               {
                 "name": "distinct_count",
-                "value": 574154,
+                "value": 592911,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 574154 and target numeric 574950 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 574950,
-                      "type": "MODIFIED"
+                      "target": 593650,
+                      "description": "Source numeric 592911 and target numeric 593650 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
                 "name": "max",
-                "value": "2026-11-18T13:50:55.295+00:00",
+                "value": "2027-01-22T12:43:02.315Z",
                 "diff": {
-                  "type": "UNCHANGED"
+                  "type": "MODIFIED",
+                  "events": [
+                    {
+                      "type": "MODIFIED",
+                      "path": "value",
+                      "target": "2027-01-28T23:40:09.941Z"
+                    }
+                  ]
                 }
               },
               {
                 "name": "min",
-                "value": "1991-10-07T18:08:36.669+00:00",
+                "value": "1991-10-07T18:08:36.669Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
               },
               {
                 "name": "null_count",
-                "value": 3266688,
+                "value": 3379187,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 3266688 and target numeric 3271192 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 3271192,
-                      "type": "MODIFIED"
+                      "target": 3383682,
+                      "description": "Source numeric 3379187 and target numeric 3383682 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               }
             ],
@@ -1454,25 +1414,25 @@
                 "name": "top_values",
                 "value": [
                   null,
-                  "1999-12-23T18:31:38.171+00:00",
-                  "2000-12-24T23:39:10.137+00:00",
-                  "2015-12-14T21:28:41.229+00:00",
-                  "2016-12-14T21:28:41.229+00:00",
-                  "2017-12-14T21:28:41.229+00:00",
-                  "2001-01-06T04:46:25.992+00:00",
-                  "1993-12-27T04:03:15.570+00:00",
-                  "2001-01-06T07:04:22.674+00:00",
-                  "2002-01-02T14:24:08.969+00:00",
-                  "2019-12-14T21:28:41.229+00:00",
-                  "2010-12-14T21:28:41.229+00:00",
-                  "2001-01-06T05:27:17.070+00:00",
-                  "2001-12-28T01:40:26.606+00:00",
-                  "2002-12-28T06:36:44.100+00:00",
-                  "1998-01-03T10:54:48.997+00:00",
-                  "1999-12-23T08:31:57.219+00:00",
-                  "2001-01-05T13:53:40.648+00:00",
-                  "2003-01-05T06:03:23.213+00:00",
-                  "1997-12-28T11:26:24.178+00:00"
+                  "1999-12-23T18:31:38.171Z",
+                  "2016-12-14T21:28:41.229Z",
+                  "2000-12-24T23:39:10.137Z",
+                  "2015-12-14T21:28:41.229Z",
+                  "2001-01-06T04:46:25.992Z",
+                  "2017-12-14T21:28:41.229Z",
+                  "1993-12-27T04:03:15.570Z",
+                  "2019-12-14T21:28:41.229Z",
+                  "2002-12-28T06:36:44.100Z",
+                  "2001-01-06T07:04:22.674Z",
+                  "2002-01-02T14:24:08.969Z",
+                  "2003-01-05T06:03:23.213Z",
+                  "2010-12-14T21:28:41.229Z",
+                  "1998-01-03T10:54:48.997Z",
+                  "2001-01-06T05:27:17.070Z",
+                  "2001-12-28T01:40:26.606Z",
+                  "1999-12-23T08:31:57.219Z",
+                  "2001-01-05T13:53:40.648Z",
+                  "2013-12-14T21:28:41.229Z"
                 ],
                 "diff": {
                   "type": "UNCHANGED"
@@ -1492,32 +1452,32 @@
         "gauges": [
           {
             "name": "hash_agg",
-            "value": -4761048882384366841,
+            "value": 2114136404272070201,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric -4761048882384366841 and target numeric 5168783530803768859 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": 5168783530803768859,
-                  "type": "MODIFIED"
+                  "target": 2087650777792728181,
+                  "description": "Source numeric 2114136404272070201 and target numeric 2087650777792728181 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           },
           {
             "name": "row_count",
-            "value": 3944990,
+            "value": 4080965,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric 3944990 and target numeric 3950429 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": 3950429,
-                  "type": "MODIFIED"
+                  "target": 4086404,
+                  "description": "Source numeric 4080965 and target numeric 4086404 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           }
         ],
@@ -1538,6 +1498,7 @@
           "referenceDatabase": "SYNTHETIC_SALES",
           "referenceSchema": "MAIN",
           "referenceTable": "CUSTOMER",
+          "referenceQualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
           "referenceColumns": [
             "ID"
           ],
@@ -1554,6 +1515,7 @@
           "referenceDatabase": "SYNTHETIC_SALES",
           "referenceSchema": "MAIN",
           "referenceTable": "PRODUCT",
+          "referenceQualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
           "referenceColumns": [
             "ID"
           ],
@@ -1639,17 +1601,17 @@
               },
               {
                 "name": "stddev",
-                "value": 2957.5058607652836,
+                "value": 2936.594748562525,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 2957.5058607652836 and target value 2956.664681931145 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 2956.664681931145,
-                      "type": "MODIFIED"
+                      "target": 2935.76353442848,
+                      "description": "Source value 2936.594748562525 and target value 2935.76353442848 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -2080,29 +2042,29 @@
             "gauges": [
               {
                 "name": "distinct_count",
-                "value": 32215,
+                "value": 32854,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 32215 and target numeric 32241 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 32241,
-                      "type": "MODIFIED"
+                      "target": 32878,
+                      "description": "Source numeric 32854 and target numeric 32878 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
                 "name": "max",
-                "value": "2023-10-23T18:22:08.443+00:00",
+                "value": "2023-10-23T18:22:08.443Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
               },
               {
                 "name": "min",
-                "value": "1990-08-23T20:17:05.686+00:00",
+                "value": "1990-08-23T20:17:05.686Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
@@ -2119,26 +2081,26 @@
               {
                 "name": "top_values",
                 "value": [
-                  "1992-09-12T18:07:29.089+00:00",
-                  "1992-09-11T18:07:29.089+00:00",
-                  "1992-09-13T18:07:29.089+00:00",
-                  "1992-09-14T18:07:29.089+00:00",
-                  "1992-09-15T18:07:29.089+00:00",
-                  "1992-09-17T18:07:29.089+00:00",
-                  "1992-09-18T18:07:29.089+00:00",
-                  "1992-09-19T18:07:29.089+00:00",
-                  "1992-09-20T18:07:29.089+00:00",
-                  "1992-09-21T18:07:29.089+00:00",
-                  "1992-09-22T18:07:29.089+00:00",
-                  "1992-09-23T18:07:29.089+00:00",
-                  "1992-09-29T18:07:29.089+00:00",
-                  "1992-09-30T18:07:29.089+00:00",
-                  "1992-10-01T18:07:29.089+00:00",
-                  "1992-10-02T18:07:29.089+00:00",
-                  "1992-10-03T18:07:29.089+00:00",
-                  "1992-10-05T18:07:29.089+00:00",
-                  "1992-10-06T18:07:29.089+00:00",
-                  "1992-10-07T18:07:29.089+00:00"
+                  "1992-09-12T18:07:29.089Z",
+                  "1992-09-11T18:07:29.089Z",
+                  "1992-09-13T18:07:29.089Z",
+                  "1992-09-14T18:07:29.089Z",
+                  "1992-09-15T18:07:29.089Z",
+                  "1992-09-17T18:07:29.089Z",
+                  "1992-09-18T18:07:29.089Z",
+                  "1992-09-19T18:07:29.089Z",
+                  "1992-09-20T18:07:29.089Z",
+                  "1992-09-21T18:07:29.089Z",
+                  "1992-09-22T18:07:29.089Z",
+                  "1992-09-23T18:07:29.089Z",
+                  "1992-09-29T18:07:29.089Z",
+                  "1992-09-30T18:07:29.089Z",
+                  "1992-10-01T18:07:29.089Z",
+                  "1992-10-02T18:07:29.089Z",
+                  "1992-10-03T18:07:29.089Z",
+                  "1992-10-05T18:07:29.089Z",
+                  "1992-10-06T18:07:29.089Z",
+                  "1992-10-07T18:07:29.089Z"
                 ],
                 "diff": {
                   "type": "UNCHANGED"
@@ -2184,46 +2146,46 @@
             "gauges": [
               {
                 "name": "distinct_count",
-                "value": 12775,
+                "value": 12978,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 12775 and target numeric 12785 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 12785,
-                      "type": "MODIFIED"
+                      "target": 12989,
+                      "description": "Source numeric 12978 and target numeric 12989 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
                 "name": "max",
-                "value": "2023-06-21T04:46:10.692+00:00",
+                "value": "2023-06-21T04:46:10.692Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
               },
               {
                 "name": "min",
-                "value": "1993-10-02T20:17:05.686+00:00",
+                "value": "1993-10-02T20:17:05.686Z",
                 "diff": {
                   "type": "UNCHANGED"
                 }
               },
               {
                 "name": "null_count",
-                "value": 39967,
+                "value": 40880,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 39967 and target numeric 40003 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 40003,
-                      "type": "MODIFIED"
+                      "target": 40915,
+                      "description": "Source numeric 40880 and target numeric 40915 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               }
             ],
@@ -2232,25 +2194,25 @@
                 "name": "top_values",
                 "value": [
                   null,
-                  "1998-11-13T14:33:59.247+00:00",
-                  "2000-09-16T14:13:26.044+00:00",
-                  "2003-08-07T18:53:17.734+00:00",
-                  "1996-12-23T18:07:29.089+00:00",
-                  "1998-05-01T18:07:29.089+00:00",
-                  "1998-05-17T18:07:29.089+00:00",
-                  "2000-07-15T14:13:26.044+00:00",
-                  "2000-07-16T14:13:26.044+00:00",
-                  "2001-01-05T01:18:07.569+00:00",
-                  "2002-01-27T14:33:59.247+00:00",
-                  "2002-03-11T14:13:26.044+00:00",
-                  "2002-05-20T18:53:17.734+00:00",
-                  "2002-06-02T01:18:07.569+00:00",
-                  "2003-01-31T20:49:46.429+00:00",
-                  "2003-06-06T13:26:04.637+00:00",
-                  "2003-08-12T04:38:41.478+00:00",
-                  "2003-11-07T01:53:46.888+00:00",
-                  "2004-07-29T22:24:19.135+00:00",
-                  "2005-09-11T01:53:46.888+00:00"
+                  "1998-11-13T14:33:59.247Z",
+                  "2000-09-16T14:13:26.044Z",
+                  "2002-08-31T18:53:17.734Z",
+                  "2003-08-07T18:53:17.734Z",
+                  "1996-12-23T18:07:29.089Z",
+                  "1998-05-01T18:07:29.089Z",
+                  "1998-05-17T18:07:29.089Z",
+                  "2000-07-15T14:13:26.044Z",
+                  "2000-07-16T14:13:26.044Z",
+                  "2001-01-05T01:18:07.569Z",
+                  "2002-01-27T14:33:59.247Z",
+                  "2002-03-11T14:13:26.044Z",
+                  "2002-05-20T18:53:17.734Z",
+                  "2002-06-02T01:18:07.569Z",
+                  "2003-01-31T20:49:46.429Z",
+                  "2003-06-06T13:26:04.637Z",
+                  "2003-08-12T04:38:41.478Z",
+                  "2003-11-07T01:53:46.888Z",
+                  "2004-07-29T22:24:19.135Z"
                 ],
                 "diff": {
                   "type": "UNCHANGED"
@@ -2331,17 +2293,17 @@
               },
               {
                 "name": "stddev",
-                "value": 1394.05824391066,
+                "value": 1395.7246009949745,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 1394.05824391066 and target value 1394.1264767666316 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 1394.1264767666316,
-                      "type": "MODIFIED"
+                      "target": 1395.789586213865,
+                      "description": "Source value 1395.7246009949745 and target value 1395.789586213865 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -2421,17 +2383,17 @@
             "gauges": [
               {
                 "name": "distinct_count",
-                "value": 24156,
+                "value": 24218,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source numeric 24156 and target numeric 24160 were compared directly",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 24160,
-                      "type": "MODIFIED"
+                      "target": 24220,
+                      "description": "Source numeric 24218 and target numeric 24220 were compared directly"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -2464,17 +2426,17 @@
               },
               {
                 "name": "stddev",
-                "value": 3060.458200555051,
+                "value": 3063.7019592134993,
                 "diff": {
+                  "type": "MODIFIED",
                   "events": [
                     {
-                      "description": "Source value 3060.458200555051 and target value 3060.5964854154236 were compared as double precision floating point numbers with a tolerance of 1.0E-5",
+                      "type": "MODIFIED",
                       "path": "value",
-                      "target": 3060.5964854154236,
-                      "type": "MODIFIED"
+                      "target": 3064.1584807038003,
+                      "description": "Source value 3063.7019592134993 and target value 3064.1584807038003 were compared as double precision floating point numbers with a tolerance of 1.0E-5"
                     }
-                  ],
-                  "type": "MODIFIED"
+                  ]
                 }
               },
               {
@@ -2496,18 +2458,18 @@
                   1406.81,
                   6172.21,
                   5957.73,
-                  1600.71,
                   1650.09,
-                  888.31,
+                  1600.71,
                   1759.31,
-                  2774.07,
+                  888.31,
                   1160.52,
-                  805.46,
+                  2774.07,
                   2700.26,
+                  805.46,
                   1824.22,
                   1221.54,
-                  997.65,
                   1097.43,
+                  3461.54,
                   551.93
                 ],
                 "diff": {
@@ -2528,32 +2490,32 @@
         "gauges": [
           {
             "name": "hash_agg",
-            "value": 3494836560916292693,
+            "value": 8465190688448160089,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric 3494836560916292693 and target numeric -9151024605080238851 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": -9151024605080238851,
-                  "type": "MODIFIED"
+                  "target": -1600642797787951791,
+                  "description": "Source numeric 8465190688448160089 and target numeric -1600642797787951791 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           },
           {
             "name": "row_count",
-            "value": 55300,
+            "value": 56550,
             "diff": {
+              "type": "MODIFIED",
               "events": [
                 {
-                  "description": "Source numeric 55300 and target numeric 55350 were compared directly",
+                  "type": "MODIFIED",
                   "path": "value",
-                  "target": 55350,
-                  "type": "MODIFIED"
+                  "target": 56600,
+                  "description": "Source numeric 56550 and target numeric 56600 were compared directly"
                 }
-              ],
-              "type": "MODIFIED"
+              ]
             }
           }
         ],
@@ -2576,6 +2538,7 @@
           }
         }
       ],
+      "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
       "identityColumn": {
         "name": "ID",
         "ordinalPosition": 1,
@@ -2621,7 +2584,7 @@
             },
             {
               "name": "stddev",
-              "value": 2957.5058607652836
+              "value": 2936.594748562525
             },
             {
               "name": "zero_count",
@@ -2657,7 +2620,6 @@
           ]
         }
       },
-      "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
       "diff": {
         "type": "MODIFIED"
       }
@@ -3241,7 +3203,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_ATTRIBUTES",
       "type": "VIEW",
-      "comment": "Employment, job openings, labor turnover, and wages tracked across US regions in the LAUS, JOLTS, and SAE reports from the BLS.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_employment_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, related industry, and size of the establishment referenced.",
+      "comment": "Employment, unemployment, job openings, labor turnover, hours, and earnings tracked for the US and its regions in the BLS Employment Situation (CES and CPS), LAUS, JOLTS, and SAE reports.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: the monthly Employment Situation release combines the Current Employment Statistics (CES) payroll survey, which provides national employment, hours, and earnings by industry, and the Current Population Survey (CPS) household survey, which provides national labor force, employment, and unemployment statistics by demographic group; Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_employment_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, related industry, and size of the establishment referenced.",
       "columns": [
         {
           "name": "VARIABLE",
@@ -3345,24 +3307,24 @@
           "comment": "Frequency of the variable measurement",
           "type": {
             "name": "TEXT",
-            "precision": 7,
+            "precision": 16777216,
             "scale": 0,
-            "length": 7,
+            "length": 16777216,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 7,
+            "precision": 16777216,
             "scale": 0,
-            "length": 7,
+            "length": 16777216,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(7)",
+          "dataType": "TEXT(16777216)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -3406,27 +3368,27 @@
         {
           "name": "REPORT",
           "ordinalPosition": 6,
-          "comment": "BLS dataset the time series originates from",
+          "comment": "BLS dataset the time series originates from: Current Employment Statistics (National), Current Population Survey (CPS), JOLTS, Local Area Unemployment, or State and Metro Employment",
           "type": {
             "name": "TEXT",
-            "precision": 26,
+            "precision": 40,
             "scale": 0,
-            "length": 26,
+            "length": 40,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 26,
+            "precision": 40,
             "scale": 0,
-            "length": 26,
+            "length": 40,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(26)",
+          "dataType": "TEXT(40)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -3532,7 +3494,7 @@
           }
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.290Z",
+      "createdAt": "2026-11-04T21:43:24.983Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_ATTRIBUTES",
       "diff": {
         "type": "UNCHANGED"
@@ -3543,7 +3505,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_TIMESERIES",
       "type": "VIEW",
-      "comment": "Employment, job openings, labor turnover, and wages tracked across US regions in the LAUS, JOLTS, and SAE reports from the BLS.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nEach row represents a distinct timeseries collected by the BLS reports (LAUS, JOLTS, and SAE), date, and value by geographic entity JOINABLE to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_employment_attributes table.",
+      "comment": "Employment, unemployment, job openings, labor turnover, hours, and earnings tracked for the US and its regions in the BLS Employment Situation (CES and CPS), LAUS, JOLTS, and SAE reports.\n\nThe US Bureau of Labor Statistics (BLS) produces granular employment reports: the monthly Employment Situation release combines the Current Employment Statistics (CES) payroll survey, which provides national employment, hours, and earnings by industry, and the Current Population Survey (CPS) household survey, which provides national labor force, employment, and unemployment statistics by demographic group; Local Area Unemployment Statistics (LAUS) provides monthly and annual employment, unemployment, and labor force data for states and localities; Job Openings and Labor Turnover Survey (JOLTS) covers labor demand and turnover rates, including data on job openings, hires, and separations; and State and Metro Employment (SAE) delivers employment and wage data across various industries at state and metropolitan levels.\n\nEach row represents a distinct timeseries collected by the BLS reports (CES, CPS, LAUS, JOLTS, and SAE), date, and value by geographic entity JOINABLE to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_employment_attributes table.",
       "columns": [
         {
           "name": "GEO_ID",
@@ -3704,9 +3666,41 @@
           "diff": {
             "type": "UNCHANGED"
           }
+        },
+        {
+          "name": "VALUE_STATUS",
+          "ordinalPosition": 6,
+          "comment": "Revision status of the value: PRELIMINARY (BLS may still revise it: the latest months of CES, SAE, LAUS, JOLTS and PPI, the latest 4 months of Import/Export prices, initial Chained CPI), INTERIM (Chained CPI interim), FINAL, or REVISED (a final value BLS later changed, e.g. an annual benchmark or a seasonal factor recalculation, or one BLS marks revised or corrected). Revisions are tracked from this column's first publication; earlier ones are FINAL.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.285Z",
+      "createdAt": "2026-11-20T18:16:14.212Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_EMPLOYMENT_TIMESERIES",
       "diff": {
         "type": "UNCHANGED"
@@ -3717,7 +3711,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_PRICE_ATTRIBUTES",
       "type": "VIEW",
-      "comment": "US CPI and average price data, measuring average change in prices paid by consumers for goods and services over time and thus inflation, reported by the Bureau of Labor Statistics.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service).\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_price_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, consumer product, and CPI base type (e.g., standard or alternative).",
+      "comment": "US consumer, producer and import/export price indexes and average prices from the Bureau of Labor Statistics, with CPI (CPI-U, CPI-W, chained C-CPI-U), average prices, Producer Price Indexes and Import/Export Price Indexes.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. Next to the CPI for All Urban Consumers (CPI-U), it covers the CPI for Urban Wage Earners and Clerical Workers (CPI-W, the basis of Social Security cost-of-living adjustments) and the Chained CPI for All Urban Consumers (C-CPI-U), which accounts for consumers substituting between items. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service). The Producer Price Index (PPI) measures the average change in selling prices received by domestic producers, by commodity (including the headline Final Demand index) and by NAICS industry. The Import/Export Price Indexes measure the change in prices of goods and services traded with other countries, by BEA end use, NAICS, Harmonized System and country or region of origin or destination.\n\nProvides a wide format breakdown of variables included in the bureau_of_labor_statistics_price_timeseries table. The BLS report is provided for reference. Additionally, variables are defined by seasonal adjustment, frequency, unit (index base), product, and CPI base type (e.g., standard or alternative).\n\nThe PPI, Import/Export, CPI-W and C-CPI-U variables are BLS series ids with a frequency and seasonal adjustment suffix (e.g. WPSFD4.M_SA, EIUIR.M_NSA, CWURSA0SA01982-84.M, as in the financial_economic_indicators tables), named after the BLS title with its code, frequency and index base (e.g. \"PPI Commodity: Final demand (code FD4), Monthly, 2009-11 Index Date (Seasonally adjusted)\"). PPI values are preliminary for four months after first publication, Import/Export values may be revised in each of the three following months, and C-CPI-U values are initial, then interim, and final 10-12 months later; each series is revised in place, and earlier values are kept in the history and point-in-time tables.\n\nImport/Export Price Indexes by origin or destination name their trade partner in exporter_geo_id and importer_geo_id (e.g. imports from China: exporter country/CHN, importer country/USA; BLS regions such as the Pacific Rim are country groups in the geography tables).",
       "columns": [
         {
           "name": "VARIABLE",
@@ -3882,27 +3876,27 @@
         {
           "name": "REPORT",
           "ordinalPosition": 6,
-          "comment": "BLS dataset the time series originates from",
+          "comment": "BLS dataset the time series originates from (Consumer Price Index, Average Price, Consumer Price Index (CPI-W), Chained Consumer Price Index (C-CPI-U), Producer Price Index by Commodity, Producer Price Index by Industry, Import and Export Price Indexes)",
           "type": {
             "name": "TEXT",
-            "precision": 20,
+            "precision": 38,
             "scale": 0,
-            "length": 20,
+            "length": 38,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 20,
+            "precision": 38,
             "scale": 0,
-            "length": 20,
+            "length": 38,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(20)",
+          "dataType": "TEXT(38)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -3914,7 +3908,7 @@
         {
           "name": "PRODUCT",
           "ordinalPosition": 7,
-          "comment": "Consumer product being measured",
+          "comment": "Product, commodity, industry or trade category being measured, as BLS describes it",
           "type": {
             "name": "TEXT",
             "precision": 16777216,
@@ -3946,27 +3940,155 @@
         {
           "name": "BASE_TYPE",
           "ordinalPosition": 8,
-          "comment": "Base type utilized for CPI measurement, standard or alternative",
+          "comment": "Base type utilized for CPI measurement, standard or alternative (CPI series only)",
           "type": {
             "name": "TEXT",
-            "precision": 24,
+            "precision": 16777216,
             "scale": 0,
-            "length": 24,
+            "length": 16777216,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "mappedType": {
             "name": "TEXT",
-            "precision": 24,
+            "precision": 16777216,
             "scale": 0,
-            "length": 24,
+            "length": 16777216,
             "diff": {
               "type": "UNCHANGED"
             }
           },
           "dataTypeName": "TEXT",
-          "dataType": "TEXT(24)",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
+        },
+        {
+          "name": "EXPORTER_GEO_ID",
+          "ordinalPosition": 9,
+          "comment": "A unique identifier for the exporting country or region of an Import/Export Price Index by origin or destination (country/USA for US exports), NULL otherwise. Joinable to other geography tables including GEOGRAPHY_INDEX, GEOGRAPHY_RELATIONSHIPS, and GEOGRAPHY_CHARACTERISTICS.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
+        },
+        {
+          "name": "IMPORTER_GEO_ID",
+          "ordinalPosition": 10,
+          "comment": "A unique identifier for the importing country or region of an Import/Export Price Index by origin or destination (country/USA for US imports), NULL otherwise. Joinable to other geography tables including GEOGRAPHY_INDEX, GEOGRAPHY_RELATIONSHIPS, and GEOGRAPHY_CHARACTERISTICS.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
+        },
+        {
+          "name": "CLASSIFICATION",
+          "ordinalPosition": 11,
+          "comment": "Classification of the series, as BLS names it: the survey for CPI-U, CPI-W, C-CPI-U, Average Price, PPI Commodity and PPI Industry; for Import/Export Price Indexes the classification of the index (BEA End Use, NAICS, Harmonized System, Advanced Technology Products, Services, Balance of Payments, International Services, or Terms of Trade)",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
+        },
+        {
+          "name": "ITEM_CODE",
+          "ordinalPosition": 12,
+          "comment": "BLS item code of the series: the item_code of the BLS series files for CPI-U, CPI-W, C-CPI-U (e.g. SA0) and Average Price (e.g. 701111); for PPI and Import/Export the code shown in variable_name (PPI Commodity group and item, e.g. FD4; PPI Industry industry or industry/product, e.g. 325314; Import/Export e.g. 0102, ATP01, C131). NULL when the series has no code (e.g. all commodities)",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
           "nullable": true,
           "identity": false,
           "primaryKey": false,
@@ -3976,7 +4098,7 @@
           }
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.068Z",
+      "createdAt": "2026-11-20T18:14:54.048Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_PRICE_ATTRIBUTES",
       "diff": {
         "type": "UNCHANGED"
@@ -3987,7 +4109,7 @@
       "schema": "CYBERSYN",
       "name": "BUREAU_OF_LABOR_STATISTICS_PRICE_TIMESERIES",
       "type": "VIEW",
-      "comment": "US CPI and average price data, measuring average change in prices paid by consumers for goods and services over time and thus inflation, at the country, region, division, and CBSA levels, reported by the Bureau of Labor Statistics.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service).\n\nEach row represents a distinct timeseries from the CPI & Average Price BLS reports, date, and value by geographic entity, joinable to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_price_attributes table.",
+      "comment": "US consumer, producer and import/export price indexes and average prices from the Bureau of Labor Statistics, with CPI (CPI-U, CPI-W, chained C-CPI-U) and average prices at the country, region, division, and CBSA levels, and the national Producer Price Indexes and Import/Export Price Indexes.\n\nThe US Bureau of Labor Statistics (BLS) releases the Consumer Price Index (CPI) report, which measures the average change in prices paid by consumers for goods and services over time. This report serves as a key indicator of inflation. Next to the CPI for All Urban Consumers (CPI-U), it covers the CPI for Urban Wage Earners and Clerical Workers (CPI-W, the basis of Social Security cost-of-living adjustments) and the Chained CPI for All Urban Consumers (C-CPI-U), which accounts for consumers substituting between items. The Average Price report provides estimates of price levels (i.e. average price paid by the consumer for a good or service). The Producer Price Index (PPI) measures the average change in selling prices received by domestic producers, by commodity (including the headline Final Demand index) and by NAICS industry. The Import/Export Price Indexes measure the change in prices of goods and services traded with other countries, by BEA end use, NAICS, Harmonized System and country or region of origin or destination.\n\nEach row represents a distinct timeseries from the CPI, Average Price, PPI and Import/Export BLS reports, date, and value by geographic entity, joinable to Cybersyn's geography entity tables. Each variable is detailed in the bureau_of_labor_statistics_price_attributes table.\n\nThe PPI, Import/Export, CPI-W and C-CPI-U variables are BLS series ids with a frequency and seasonal adjustment suffix (e.g. WPSFD4.M_SA, EIUIR.M_NSA, CWURSA0SA01982-84.M, as in the financial_economic_indicators tables), named after the BLS title with its code, frequency and index base (e.g. \"PPI Commodity: Final demand (code FD4), Monthly, 2009-11 Index Date (Seasonally adjusted)\"). PPI values are preliminary for four months after first publication, Import/Export values may be revised in each of the three following months, and C-CPI-U values are initial, then interim, and final 10-12 months later; each series is revised in place, and earlier values are kept in the history and point-in-time tables.",
       "columns": [
         {
           "name": "GEO_ID",
@@ -4148,9 +4270,41 @@
           "diff": {
             "type": "UNCHANGED"
           }
+        },
+        {
+          "name": "VALUE_STATUS",
+          "ordinalPosition": 6,
+          "comment": "Revision status of the value: PRELIMINARY (BLS may still revise it: the latest months of CES, SAE, LAUS, JOLTS and PPI, the latest 4 months of Import/Export prices, initial Chained CPI), INTERIM (Chained CPI interim), FINAL, or REVISED (a final value BLS later changed, e.g. an annual benchmark or a seasonal factor recalculation, or one BLS marks revised or corrected). Revisions are tracked from this column's first publication; earlier ones are FINAL.",
+          "type": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "mappedType": {
+            "name": "TEXT",
+            "precision": 16777216,
+            "scale": 0,
+            "length": 16777216,
+            "diff": {
+              "type": "UNCHANGED"
+            }
+          },
+          "dataTypeName": "TEXT",
+          "dataType": "TEXT(16777216)",
+          "nullable": true,
+          "identity": false,
+          "primaryKey": false,
+          "partitionKey": false,
+          "diff": {
+            "type": "UNCHANGED"
+          }
         }
       ],
-      "createdAt": "2025-11-22T19:36:04.149Z",
+      "createdAt": "2026-11-20T18:14:54.047Z",
       "qualifiedName": "FINANCE__ECONOMICS.CYBERSYN.BUREAU_OF_LABOR_STATISTICS_PRICE_TIMESERIES",
       "diff": {
         "type": "UNCHANGED"
@@ -17448,5 +17602,45 @@
         "type": "UNCHANGED"
       }
     }
-  ]
+  ],
+  "erdGraph": {
+    "edges": [
+      {
+        "from": "SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "diffType": "UNCHANGED"
+      },
+      {
+        "from": "SYNTHETIC_SALES.MAIN.PRODUCT",
+        "to": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "diffType": "UNCHANGED"
+      }
+    ],
+    "vertices": [
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.CUSTOMER",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "CUSTOMER"
+      },
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.ORDER_HISTORY",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "ORDER_HISTORY"
+      },
+      {
+        "id": "TABLE-SYNTHETIC_SALES.MAIN.PRODUCT",
+        "type": "TABLE",
+        "qualifiedName": "SYNTHETIC_SALES.MAIN.PRODUCT",
+        "database": "SYNTHETIC_SALES",
+        "schema": "MAIN",
+        "name": "PRODUCT"
+      }
+    ]
+  }
 }
